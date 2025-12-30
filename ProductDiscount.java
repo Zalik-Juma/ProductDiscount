@@ -1,4 +1,3 @@
-/Program to compute discount
 /*
 *Name:Zalik Barasa Juma
 *Reg No: J77-10594-2024
@@ -59,4 +58,5 @@ public class Main {
         
         scanner.close();
     }
+
 }
